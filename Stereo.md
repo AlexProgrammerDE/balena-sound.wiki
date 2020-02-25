@@ -1,0 +1,1 @@
+# balenaSound Stereo build guide
