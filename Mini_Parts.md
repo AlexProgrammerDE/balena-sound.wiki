@@ -1,0 +1,1 @@
+# balenaSound Mini Parts list
